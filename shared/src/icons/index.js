@@ -144,9 +144,3 @@ export const WifiOff = makeIcon('WifiOff', 'wifi-off');
 export const X = makeIcon('X', 'close');
 export const XCircle = makeIcon('XCircle', 'x-circle');
 export const Zap = makeIcon('Zap', 'bolt');
-
-// Pixelicons Brand Icons
-export const BrandGoogle = makeIcon('BrandGoogle', 'brand-google');
-export const BrandSupabase = makeIcon('BrandSupabase', 'brand-supabase');
-export const BrandGoogleGemini = makeIcon('BrandGoogleGemini', 'google-gemini');
-export const BrandGoogleDrive = makeIcon('BrandGoogleDrive', 'brand-google-drive');

@@ -4,7 +4,7 @@ Offline-first class record and grading app for teachers, on **macOS and Windows*
 
 No account, no internet, no cloud. Records are saved on your own computer, with daily backups and JSON export and import.
 
-Prefer your browser? [eSIMS Online](https://esims.marsu-cics.com/login) is a separate, paid version.
+Prefer your browser? [eSIMS Online](https://esims.marsu-cics.com/login) is a separate, paid version. Its code is not part of this repository.
 
 Website and downloads: https://esims.marsu-cics.com/download/
 
