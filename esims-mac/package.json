@@ -1,0 +1,10 @@
+{
+  "name": "esims-mac",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "setup": "npm ci --prefix ../shared",
+    "start": "npm run build:apple-ai --prefix ../shared && npm run electron:start --prefix ../shared",
+    "build": "npm run build:mac --prefix ../shared"
+  }
+}

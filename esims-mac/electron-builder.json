@@ -1,0 +1,67 @@
+{
+  "appId": "io.github.b0urbonn.esims",
+  "productName": "eSIMS",
+  "copyright": "Copyright © 2026 Raphael Dale Ogbac",
+  "directories": {
+    "output": "../esims-mac/release",
+    "buildResources": "../esims-mac"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "../esims-mac/bin",
+      "to": "bin",
+      "filter": [
+        "esims-apple-ai"
+      ]
+    },
+    {
+      "from": "../LICENSE",
+      "to": "LICENSE"
+    },
+    {
+      "from": "../THIRD_PARTY_NOTICES.md",
+      "to": "THIRD_PARTY_NOTICES.md"
+    }
+  ],
+  "mac": {
+    "category": "public.app-category.education",
+    "icon": "icon.icns",
+    "hardenedRuntime": false,
+    "gatekeeperAssess": false,
+    "identity": "-",
+    "target": [
+      {
+        "target": "dmg",
+        "arch": [
+          "arm64"
+        ]
+      },
+      {
+        "target": "zip",
+        "arch": [
+          "arm64"
+        ]
+      }
+    ]
+  },
+  "dmg": {
+    "title": "eSIMS Installer",
+    "contents": [
+      {
+        "x": 130,
+        "y": 220
+      },
+      {
+        "x": 410,
+        "y": 220,
+        "type": "link",
+        "path": "/Applications"
+      }
+    ]
+  }
+}

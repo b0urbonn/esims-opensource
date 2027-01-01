@@ -1,0 +1,37 @@
+name: Windows build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: shared
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: shared/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run build:win -- --publish never
+      - run: node scripts/smoke-test.mjs ../esims-win/release/win-unpacked/eSIMS.exe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eSIMS-windows
+          path: |
+            esims-win/release/*.exe
+            shared/smoke-screens
+          retention-days: 7

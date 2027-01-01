@@ -1,0 +1,38 @@
+{
+  "appId": "io.github.b0urbonn.esims",
+  "productName": "eSIMS",
+  "copyright": "Copyright © 2026 Raphael Dale Ogbac",
+  "directories": {
+    "output": "../esims-win/release",
+    "buildResources": "../esims-win"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "../LICENSE",
+      "to": "LICENSE"
+    },
+    {
+      "from": "../THIRD_PARTY_NOTICES.md",
+      "to": "THIRD_PARTY_NOTICES.md"
+    }
+  ],
+  "win": {
+    "icon": "icon.png",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ]
+  },
+  "nsis": {
+    "artifactName": "eSIMS-Setup-${version}.${ext}"
+  }
+}

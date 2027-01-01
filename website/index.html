@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eSIMS · Free class record and grading app for teachers</title>
+<meta name="description" content="eSIMS is a free, open-source class record and grading app for teachers. Works offline on Mac and Windows.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#f3f5f3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="eSIMS · Free class record and grading app for teachers">
+<meta property="og:description" content="Free, open-source class records that work offline on Mac and Windows.">
+<meta name="twitter:card" content="summary">
+<!-- Once the site has an address, add og:url and og:image (assets/poster.jpg) with full URLs. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#top"><img src="assets/icon.svg" alt="" width="32" height="32">eSIMS</a>
+  <nav>
+    <a href="#grading">Grading</a>
+    <a href="#record">Class record</a>
+    <a href="#about">About</a>
+    <a href="#changelog">Changelog</a>
+    <a href="#support">Support</a>
+    <a href="https://github.com/b0urbonn/esims-opensource">GitHub</a>
+    <a class="btn small" href="#download">Download</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">Version 1.7.0 · Free and open source · Mac and Windows</p>
+    <h1>Your class record,<br>computed as you type.</h1>
+    <p class="lead">eSIMS keeps your scores, attendance and final ratings in one place. No account, no internet needed, and your records stay on your computer.</p>
+    <div class="actions">
+      <a class="btn" href="#download">Download</a>
+      <a class="btn ghost" href="https://github.com/b0urbonn/esims-opensource">View the code</a>
+    </div>
+    <figure class="frame hero-media">
+      <video src="assets/esims.mp4" poster="assets/poster.jpg" autoplay muted loop playsinline controls aria-label="A short tour of eSIMS"></video>
+      <figcaption class="sr-only">Silent tour: 30-30-40 grading, score entry, attendance, analytics and printable class records. Offline, private, no account. Free for Mac and Windows.</figcaption>
+    </figure>
+  </section>
+
+  <section class="row" id="grading">
+    <div class="copy">
+      <p class="eyebrow">Grading criteria</p>
+      <h2>Starts at 30-30-40.<br>Make it yours.</h2>
+      <p>Name your main categories, then split any of them into parts such as quizzes, recitation or attendance. Start from a template or from blank, and choose which courses use it.</p>
+      <ul>
+        <li>Ratings from 1.0 to 5.0, with 3.0 as passing</li>
+        <li>Written works, class performance, exams, or your own names</li>
+        <li>A different system for each course if you need it</li>
+      </ul>
+    </div>
+    <figure class="frame narrow"><img src="assets/criteria.jpg" alt="Splitting each grading category into parts" loading="lazy" width="1200" height="1200"></figure>
+  </section>
+
+  <section class="row flip">
+    <div class="copy">
+      <p class="eyebrow">Scores</p>
+      <h2>Type the score.<br>The grade follows.</h2>
+      <p>Enter scores down the list with your keyboard. The rating, the class average and the remarks update as you go.</p>
+      <ul>
+        <li>Points, rubric, pass or fail, and bonus points</li>
+        <li>Recitation tally from the wheel of names</li>
+        <li>Mark an item as not required so a blank never means INC</li>
+      </ul>
+    </div>
+    <figure class="frame"><img src="assets/scores.jpg" alt="Entering quiz scores" loading="lazy" width="1760" height="1100"></figure>
+  </section>
+
+  <section class="wide" id="record">
+    <p class="eyebrow">Class record</p>
+    <h2>Ready to print on long paper.</h2>
+    <p class="lead">Preview the PDF before you print: 8.5 × 13 inches, landscape, short column codes, and the signature lines always stay with the table. Excel and Word exports are there too.</p>
+    <figure class="frame paper"><img src="assets/paper.jpg" alt="A printed class record with made-up students" loading="lazy" width="1800" height="1177"></figure>
+  </section>
+
+  <section class="row">
+    <div class="copy">
+      <p class="eyebrow">Attendance</p>
+      <h2>Tap through the roll.</h2>
+      <p>Generate class dates from your schedule and mark present, excused or absent. Attendance counts toward the grade, and no dates are added after the semester ends.</p>
+    </div>
+    <figure class="frame"><img src="assets/attendance.jpg" alt="Attendance records by date" loading="lazy" width="1760" height="1100"></figure>
+  </section>
+
+  <section class="row flip">
+    <div class="copy">
+      <p class="eyebrow">Analytics</p>
+      <h2>See who needs you next.</h2>
+      <p>Passing rate, learners at risk, missing work and low attendance, for every section you teach.</p>
+    </div>
+    <figure class="frame"><img src="assets/analytics.jpg" alt="Student analytics with grade distribution" loading="lazy" width="1760" height="1100"></figure>
+  </section>
+
+  <section class="cards" id="privacy">
+    <h2 class="sr-only">Privacy, backups and assistant</h2>
+    <article>
+      <h3>Offline and private</h3>
+      <p>Your records are saved on your own computer. There is no account to create and no cloud to sync with.</p>
+    </article>
+    <article>
+      <h3>Backups built in</h3>
+      <p>Daily snapshots, a recycle bin with undo, and one-file export you can carry to another computer.</p>
+    </article>
+    <article>
+      <h3>Assistant on Mac</h3>
+      <p>An on-device helper powered by Apple Intelligence reads your class data and prepares changes. Nothing is saved until you press Apply.</p>
+    </article>
+  </section>
+
+  <section class="download" id="download">
+    <h2>Download eSIMS</h2>
+    <p class="lead">Version 1.7.0. Free to use, MIT licensed.</p>
+    <div class="platforms">
+      <article>
+        <h3>Mac</h3>
+        <p>For Macs with Apple silicon. The Assistant also needs macOS 26 or later with Apple Intelligence turned on.</p>
+        <a class="btn" href="https://github.com/b0urbonn/esims-opensource/releases/latest">Download for Mac</a>
+        <p class="note">The app is not notarized by Apple. Open it once, then go to System Settings → Privacy &amp; Security and choose Open Anyway.</p>
+      </article>
+      <article>
+        <h3>Windows</h3>
+        <p>For 64-bit Windows. Everything except the Assistant.</p>
+        <a class="btn" href="https://github.com/b0urbonn/esims-opensource/releases/latest">Download for Windows</a>
+        <p class="note">The installer is not signed. If Windows SmartScreen appears, choose More info, then Run anyway.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <p class="eyebrow">About</p>
+    <h2>Made for the end-of-term crunch.</h2>
+    <p class="lead">eSIMS stands for Electronic Student Information and Grading Management System. It is a class record and grading app made by Raphael Dale Ogbac, rating students from 1.0 to 5.0. It runs on your own computer and its code is open for anyone to read and improve.</p>
+  </section>
+
+  <section class="changelog" id="changelog">
+    <p class="eyebrow">Changelog</p>
+    <h2>What is new</h2>
+    <article>
+      <h3>1.7.0 <span>January 1, 2027</span></h3>
+      <ul>
+        <li><b>Added</b> Windows version</li>
+        <li><b>Added</b> 30-30-40 grading with parts and templates</li>
+        <li><b>Added</b> Rubric, pass or fail, bonus points and recitation tally</li>
+        <li><b>Added</b> Items that are not required, so a blank never means INC</li>
+        <li><b>Added</b> PDF preview of the class record on long paper</li>
+        <li><b>Changed</b> Archived terms are view-only, and attendance stops at the semester end</li>
+        <li><b>Fixed</b> Backups keep every course and section field</li>
+        <li><b>Fixed</b> Signature lines stay with the table when printing</li>
+        <li><b>Fixed</b> Bulk Grade leaves locked and rubric items alone</li>
+        <li><b>Fixed</b> A save that fails is shown as Not saved</li>
+        <li><b>Fixed</b> CSV and Word exports show item names in full</li>
+      </ul>
+    </article>
+    <article>
+      <h3>1.6.0 <span>December 16, 2026</span></h3>
+      <ul>
+        <li><b>Added</b> First standalone macOS app that works fully offline</li>
+        <li><b>Added</b> Apple Intelligence assistant and a new app icon</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="support" id="support">
+    <div class="copy">
+      <p class="eyebrow">Support</p>
+      <h2>eSIMS is free.<br>Support is welcome.</h2>
+      <p>If it saves you time at the end of the term, you can send a donation by scanning the code with GoTyme or any bank or e-wallet app that reads InstaPay QR. Transfer fees may apply.</p>
+      <p>Other ways to help:</p>
+      <ul>
+        <li>Share eSIMS with a fellow teacher</li>
+        <li><a href="https://github.com/b0urbonn/esims-opensource">Star the project on GitHub</a></li>
+        <li><a href="https://github.com/b0urbonn/esims-opensource/issues">Report a bug or ask for a feature</a></li>
+      </ul>
+    </div>
+    <figure class="qr"><img src="assets/support-qr.png" alt="GoTyme InstaPay QR code for Raphael Dale Ogbac" loading="lazy" width="910" height="1210"></figure>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>Questions</h2>
+    <details><summary>Is it really free?</summary><p>Yes. The app and its code are free under the MIT license. Donations are optional.</p></details>
+    <details><summary>Does it need the internet?</summary><p>No. Everything is saved and computed on your computer.</p></details>
+    <details><summary>Where are my records?</summary><p>On a Mac: <code>~/Library/Application Support/eSIMS</code>. On Windows: <code>%APPDATA%\eSIMS</code>.</p></details>
+    <details><summary>Can I move to another computer?</summary><p>Yes. Export a backup, then import it on the other computer. Importing replaces what is there.</p></details>
+    <details><summary>Is this an official CHED or school system?</summary><p>No. It is an independent project. Set the grading to match your school's policy and check the results before you submit grades.</p></details>
+  </section>
+</main>
+
+<footer>
+  <p>eSIMS is open source under the MIT license. Made by <a href="https://b0urbonn.github.io">Raphael Dale Ogbac</a>.</p>
+  <p>Names and scores shown on this page are made up.</p>
+</footer>
+
+<script>
+  // No autoplay for people who asked their system for less motion.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const video = document.querySelector('video');
+    video.removeAttribute('autoplay');
+    video.pause();
+  }
+</script>
+</body>
+</html>

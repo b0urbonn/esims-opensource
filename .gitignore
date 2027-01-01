@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+esims-mac/bin/
+
+.env*
+
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+smoke-screens/
