@@ -28,16 +28,18 @@ Website and downloads: https://esims.marsu-cics.com
 
 ## Build
 
-You need [Node.js](https://nodejs.org) 22 or later.
+You need [Node.js](https://nodejs.org) 22.12 or later. Go into the folder for your computer, `esims-mac` or `esims-win`:
 
 ```bash
-cd esims-mac     # or: cd esims-win
-npm run setup    # once, installs dependencies
-npm start        # run the app
-npm run build    # make the installer, in release/
+cd esims-mac
+npm run setup
+npm start
+npm run build
 ```
 
-If npm blocked the install scripts, run `node node_modules/electron/install.js` and `node node_modules/esbuild/install.js` inside `shared/`.
+`setup` is needed once, `start` runs the app, and `build` puts the installer in `release/`.
+
+Quit eSIMS first: a copy started this way uses the same records as the installed app.
 
 Tests: `cd shared && npm test`
 

@@ -10,6 +10,7 @@ mkdir -p "$OUT_DIR"
 
 SDK=""
 for candidate in \
+  "$(xcrun --sdk macosx --show-sdk-path 2>/dev/null)" \
   "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk" \
   "/Library/Developer/CommandLineTools/SDKs/MacOSX27.2.sdk" \
   "/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk"; do

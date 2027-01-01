@@ -54,9 +54,11 @@ func isContextOverflow(_ error: Error) -> Bool {
   if let genErr = error as? LanguageModelSession.GenerationError, case .exceededContextWindowSize = genErr {
     return true
   }
+  #if compiler(>=6.4) // LanguageModelError arrived with the macOS 27 SDK
   if #available(macOS 27.0, *), let modelErr = error as? LanguageModelError, case .contextSizeExceeded = modelErr {
     return true
   }
+  #endif
   return false
 }
 
