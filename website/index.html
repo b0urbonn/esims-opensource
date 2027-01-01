@@ -11,8 +11,10 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="eSIMS · Free class record and grading app for teachers">
 <meta property="og:description" content="Free, open-source class records that work offline on Mac and Windows.">
-<meta name="twitter:card" content="summary">
-<!-- Once the site has an address, add og:url and og:image (assets/poster.jpg) with full URLs. -->
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://esims.marsu-cics.com/download/">
+<meta property="og:url" content="https://esims.marsu-cics.com/download/">
+<meta property="og:image" content="https://esims.marsu-cics.com/download/assets/poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
@@ -28,6 +30,7 @@
     <a href="#about">About</a>
     <a href="#changelog">Changelog</a>
     <a href="#support">Support</a>
+    <a href="https://esims.marsu-cics.com/login">Online</a>
     <a href="https://github.com/b0urbonn/esims-opensource">GitHub</a>
     <a class="btn small" href="#download">Download</a>
   </nav>
@@ -42,9 +45,11 @@
       <a class="btn" href="#download">Download</a>
       <a class="btn ghost" href="https://github.com/b0urbonn/esims-opensource">View the code</a>
     </div>
+    <p class="online-note">Prefer your browser? <a href="https://esims.marsu-cics.com/login">eSIMS Online</a> is the paid version.</p>
     <figure class="frame hero-media">
       <video src="assets/esims.mp4" poster="assets/poster.jpg" autoplay muted loop playsinline controls aria-label="A short tour of eSIMS"></video>
-      <figcaption class="sr-only">Silent tour: 30-30-40 grading, score entry, attendance, analytics and printable class records. Offline, private, no account. Free for Mac and Windows.</figcaption>
+      <button class="sound" type="button">Play with sound</button>
+      <figcaption class="sr-only">Tour with music: 30-30-40 grading, score entry, attendance, analytics and printable class records. Offline, private, no account. Free for Mac and Windows.</figcaption>
     </figure>
   </section>
 
@@ -133,6 +138,12 @@
         <a class="btn" href="https://github.com/b0urbonn/esims-opensource/releases/latest">Download for Windows</a>
         <p class="note">The installer is not signed. If Windows SmartScreen appears, choose More info, then Run anyway.</p>
       </article>
+      <article>
+        <h3>Online <span class="tag">Paid</span></h3>
+        <p>Use eSIMS in your browser, with nothing to install.</p>
+        <a class="btn" href="https://esims.marsu-cics.com/login">Open eSIMS Online</a>
+        <p class="note">A separate paid service: it needs the internet and an authorized Google account.</p>
+      </article>
     </div>
   </section>
 
@@ -188,6 +199,7 @@
   <section class="faq" id="faq">
     <h2>Questions</h2>
     <details><summary>Is it really free?</summary><p>Yes. The app and its code are free under the MIT license. Donations are optional.</p></details>
+    <details><summary>Is there an online version?</summary><p>Yes, a paid one at <a href="https://esims.marsu-cics.com/login">esims.marsu-cics.com</a>. It is separate from the free app, and records do not sync between them.</p></details>
     <details><summary>Does it need the internet?</summary><p>No. Everything is saved and computed on your computer.</p></details>
     <details><summary>Where are my records?</summary><p>On a Mac: <code>~/Library/Application Support/eSIMS</code>. On Windows: <code>%APPDATA%\eSIMS</code>.</p></details>
     <details><summary>Can I move to another computer?</summary><p>Yes. Export a backup, then import it on the other computer. Importing replaces what is there.</p></details>
@@ -207,6 +219,14 @@
     video.removeAttribute('autoplay');
     video.pause();
   }
+  // Browsers only autoplay muted, so sound starts from a click.
+  document.querySelector('.sound').addEventListener('click', (event) => {
+    const video = document.querySelector('video');
+    video.muted = false;
+    video.currentTime = 0;
+    video.play();
+    event.currentTarget.hidden = true;
+  });
 </script>
 </body>
 </html>

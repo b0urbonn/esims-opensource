@@ -22,6 +22,11 @@ export default function About({ open, onClose }) {
                     <a href="https://github.com/b0urbonn/esims-opensource" target="_blank" rel="noreferrer" className="underline">GitHub</a>
                 </p>
 
+                <p>
+                    Prefer your browser?{' '}
+                    <a href="https://esims.marsu-cics.com/login" target="_blank" rel="noreferrer" className="underline">eSIMS Online</a> is the paid version.
+                </p>
+
                 <section>
                     <h3 className="mb-2 font-semibold text-slate-900 dark:text-white">What is new in {version}</h3>
                     {latest.map((group) => (
