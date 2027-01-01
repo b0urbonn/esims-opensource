@@ -6,7 +6,7 @@ No account, no internet, no cloud. Records are saved on your own computer, with 
 
 Prefer your browser? [eSIMS Online](https://esims.marsu-cics.com/login) is a separate, paid version. Its code is not part of this repository.
 
-Website and downloads: https://esims.marsu-cics.com/download/
+Website and downloads: https://esims.marsu-cics.com
 
 ## What it does
 

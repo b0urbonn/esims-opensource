@@ -2,7 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>if (location.pathname === '/download') location.replace('/download/' + location.hash);</script>
+<script>
+  if (location.pathname === '/download') location.replace('/download/' + location.hash);
+  // Where this page is the front of eSIMS Online, returning sign-ins and the installed web app go on to the app.
+  else if (location.pathname === '/' && (matchMedia('(display-mode: standalone)').matches
+    || /access_token|refresh_token|error_description|type=/.test(location.hash)
+    || /[?&](error|error_description)=/.test(location.search))) location.replace('/login' + location.search + location.hash);
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>eSIMS · Free class record and grading app for teachers</title>
 <meta name="description" content="eSIMS is a free, open-source class record and grading app for teachers. Works offline on Mac and Windows.">
@@ -13,8 +19,8 @@
 <meta property="og:title" content="eSIMS · Free class record and grading app for teachers">
 <meta property="og:description" content="Free, open-source class records that work offline on Mac and Windows.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://esims.marsu-cics.com/download/">
-<meta property="og:url" content="https://esims.marsu-cics.com/download/">
+<link rel="canonical" href="https://esims.marsu-cics.com/">
+<meta property="og:url" content="https://esims.marsu-cics.com/">
 <meta property="og:image" content="https://esims.marsu-cics.com/download/assets/poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,8 +37,8 @@
     <a href="#about">About</a>
     <a href="#changelog">Changelog</a>
     <a href="#support">Support</a>
-    <a href="https://esims.marsu-cics.com/login">Online</a>
     <a href="https://github.com/b0urbonn/esims-opensource">GitHub</a>
+    <a class="btn small ghost" href="https://esims.marsu-cics.com/login">Sign in</a>
     <a class="btn small" href="#download">Download</a>
   </nav>
 </header>
@@ -46,7 +52,7 @@
       <a class="btn" href="#download">Download</a>
       <a class="btn ghost" href="https://github.com/b0urbonn/esims-opensource">View the code</a>
     </div>
-    <p class="online-note">Prefer your browser? <a href="https://esims.marsu-cics.com/login">eSIMS Online</a> is the paid version.</p>
+    <p class="online-note">Using eSIMS Online, the paid browser version? <a href="https://esims.marsu-cics.com/login">Sign in</a>.</p>
     <figure class="frame hero-media">
       <video src="assets/esims.mp4" poster="assets/poster.jpg" autoplay muted loop playsinline controls aria-label="A short tour of eSIMS"></video>
       <button class="sound" type="button">Play with sound</button>
